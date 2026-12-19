@@ -1,5 +1,7 @@
 # Multi-Agent PR Merge & Team Telemetry Tracker
 
+[![CI](https://github.com/nazaa-arch/multi-agent-pr-merge-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/multi-agent-pr-merge-telemetry/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A zero-dependency Python telemetry engine and interactive Next.js dashboard for tracking **AI agent vs. human pull request ratios**, **multi-agent team (10+ agent swarm) activity**, **merge rates**, and **time-to-merge (TTM)** across GitHub repositories.
 
 Inspired by Anthropic's multi-agent engineering findings—where **72% of agents operate in teams of 10+ agents** and **90%+ of agent-authored code gets merged**—this toolkit lets engineering teams benchmark their own repositories against those reference baselines.
