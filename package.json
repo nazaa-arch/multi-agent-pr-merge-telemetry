@@ -1,0 +1,25 @@
+{
+  "name": "multi-agent-pr-merge-telemetry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js + Python GitHub telemetry dashboard tracking agent-vs-human PR ratios, multi-agent team activity, and time-to-merge.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "telemetry:export": "python -m pr_telemetry export-dashboard --out public/data/telemetry.json"
+  },
+  "dependencies": {
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
