@@ -1,6 +1,6 @@
 {
   "name": "multi-agent-pr-merge-telemetry",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Next.js + Python GitHub telemetry dashboard tracking agent-vs-human PR ratios, multi-agent team activity, and time-to-merge.",
   "scripts": {

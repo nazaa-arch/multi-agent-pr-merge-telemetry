@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "multi-agent-pr-merge-telemetry"
-version = "0.1.0"
+version = "1.0.0"
 description = "GitHub telemetry tracker for agent-vs-human PR ratios, multi-agent team activity, and time-to-merge."
 readme = "README.md"
 license = { text = "MIT" }
